@@ -62,6 +62,8 @@ and by other people:
   supports FOLD export
 * [Rhino Grasshopper FOLD plugin](https://github.com/robbykraft/rhino-grasshopper-fold)
   converts between Rhino meshes and FOLD format/data
+* [FoldBase](https://foldbase.net/fold), a browser editor for folding paper
+  airplanes, supports FOLD input and output
 
 ## [FOLD JavaScript Library](https://github.com/edemaine/fold/tree/main/doc/api.md)
 
